@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+/build/
+/node_modules/
+card-draft*.json
+line-card*.png
+line-cover*.jpg
+line-preview*.zip
+line-flex*.zip
+share-page*.zip
